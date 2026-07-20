@@ -5,8 +5,6 @@
 ![vscode](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/vscode/276544649148235776)
 [![spotify](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/spotify/276544649148235776)](https://dev.discordprofiles.me/openspotify/276544649148235776)
 
-<a href="#">![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=y2663liu&layout=compact&theme=blueberry&count_private=true&hide_border=true)</a>
-
 **Skills:**
 
 [![My Skills](https://skillicons.dev/icons?i=py,pytorch,cpp,java,kotlin,git,r,mysql,scala&theme=light)](https://skillicons.dev)
