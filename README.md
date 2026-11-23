@@ -1,25 +1,10 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&multiline=true&repeat=false&random=false&width=435&height=60&lines=Hello!+I'm+Mark+Liu+(刘亦凡);I'm+a+CS+Master's+Student+from+UBCO)](https://git.io/typing-svg)
+# Yifan Liu
 
-![status](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/status/276544649148235776?simple=true)
-![playing](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/playing/276544649148235776)
-![vscode](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/vscode/276544649148235776)
-[![spotify](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/spotify/276544649148235776)](https://dev.discordprofiles.me/openspotify/276544649148235776)
+I’m a computer science MSc student at the University of British Columbia researching touch sensing for human–computer interaction. My software development experience includes building Android apps, integrating existing REST APIs, and developing automated tests for robotics and virtualization software.
 
-**Skills:**
+## Selected work
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,cpp,java,kotlin,git,r,mysql,scala&theme=light)](https://skillicons.dev)
+- **ThumbWeave** — I built a desktop research prototype that uses live pressure-sensor data to predict where a finger press occurred.
+- **[Handwriting Annotation Tool](https://github.com/y2663liu/Handwriting_Recognition)** — I built a TypeScript web tool for labeling handwritten symbols for deep learning data preparation.
 
-<!--
-**y2663liu/y2663liu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/mark-yifan-liu/)
